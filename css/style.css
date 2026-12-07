@@ -1,0 +1,170 @@
+/* ===== Variabili: cambia qui i colori di tutta l'app ===== */
+:root {
+  --sfondo: #0f1115;
+  --card: #1a1d24;
+  --card2: #232731;
+  --bordo: #2e3340;
+  --testo: #e8eaf0;
+  --testo2: #9aa1b2;
+  --accento: #4ade80;     /* verde */
+  --accento-scuro: #16a34a;
+  --pericolo: #f87171;
+  --oro: #fbbf24;
+  --raggio: 14px;
+  --nav-h: 68px;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+body {
+  margin: 0;
+  background: var(--sfondo);
+  color: var(--testo);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  /* spazio in basso per la barra di navigazione */
+  padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 16px);
+}
+
+.nascosto { display: none !important; }
+
+/* ===== Barra in alto ===== */
+.topbar {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+  background: rgba(15,17,21,.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bordo);
+}
+.topbar h1 { margin: 0; font-size: 22px; }
+.badge { font-size: 12px; color: var(--oro); border: 1px solid var(--oro); border-radius: 99px; padding: 3px 8px; }
+
+main { padding: 16px; max-width: 640px; margin: 0 auto; }
+
+/* ===== Viste: solo quella "attiva" è visibile ===== */
+.vista { display: none; }
+.vista.attiva { display: block; }
+
+/* ===== Elementi base ===== */
+h2 { font-size: 19px; margin: 22px 0 10px; }
+h3 { font-size: 17px; margin: 0; }
+.piccolo { font-size: 14px; color: var(--testo2); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--bordo);
+  border-radius: var(--raggio);
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.riga { display: flex; gap: 8px; align-items: center; }
+.riga > .cresci { flex: 1; min-width: 0; }
+.vuoto { text-align: center; color: var(--testo2); padding: 24px 8px; }
+
+/* Pulsanti grandi: almeno 48px di altezza, comodi da toccare con le dita */
+.btn {
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--bordo);
+  border-radius: 12px;
+  background: var(--card2);
+  color: var(--testo);
+  font-size: 16px; font-weight: 600;
+  cursor: pointer;
+}
+.btn:active { transform: scale(.97); }
+.btn-primario { background: var(--accento); border-color: var(--accento); color: #06240f; }
+.btn-pericolo { background: transparent; border-color: var(--pericolo); color: var(--pericolo); }
+.btn-blocco { width: 100%; }
+.btn-icona { min-width: 48px; padding: 0; }
+
+input, select {
+  min-height: 48px;
+  width: 100%;
+  padding: 0 12px;
+  border: 1px solid var(--bordo);
+  border-radius: 12px;
+  background: var(--card2);
+  color: var(--testo);
+  font-size: 17px;
+}
+input:focus, select:focus { outline: 2px solid var(--accento); outline-offset: 1px; }
+label { display: block; font-size: 13px; color: var(--testo2); margin: 8px 0 4px; }
+
+/* Selettore del giorno (Lun / Gio / Sab) */
+.segmenti { display: flex; gap: 6px; background: var(--card); padding: 4px; border-radius: 14px; border: 1px solid var(--bordo); }
+.segmenti button { flex: 1; min-height: 46px; border: 0; border-radius: 10px; background: transparent; color: var(--testo2); font-size: 16px; font-weight: 600; }
+.segmenti button.attivo { background: var(--card2); color: var(--testo); }
+
+/* ===== Allenamento: serie ===== */
+.esercizio-testa { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+.tag { font-size: 12px; color: var(--testo2); background: var(--card2); border-radius: 99px; padding: 2px 8px; }
+.ultima { font-size: 14px; color: var(--testo2); margin-bottom: 8px; }
+.ultima b { color: var(--testo); }
+
+.serie {
+  display: grid;
+  grid-template-columns: 28px 1fr 1fr 56px 36px;
+  gap: 6px; align-items: center;
+  margin-bottom: 6px;
+}
+.serie .num { color: var(--testo2); text-align: center; font-weight: 700; }
+.serie input { text-align: center; padding: 0 4px; }
+.serie.fatta input { border-color: var(--accento-scuro); background: #12251a; }
+.serie-intestazione { font-size: 12px; color: var(--testo2); text-align: center; margin-bottom: 4px; }
+.check {
+  height: 48px; border-radius: 12px; border: 2px solid var(--bordo);
+  background: var(--card2); color: var(--testo2); font-size: 22px;
+}
+.serie.fatta .check { background: var(--accento); border-color: var(--accento); color: #06240f; }
+.elimina-serie { height: 48px; border: 0; background: none; color: var(--testo2); font-size: 20px; }
+.pr-stella { color: var(--oro); font-weight: 700; }
+
+/* ===== Timer ===== */
+.timer {
+  position: fixed; left: 0; right: 0; z-index: 20;
+  bottom: calc(var(--nav-h) + env(safe-area-inset-bottom));
+  background: #11161f; border-top: 2px solid var(--accento);
+  padding: 12px 16px 16px; text-align: center;
+  box-shadow: 0 -8px 30px rgba(0,0,0,.5);
+}
+.timer-nome { color: var(--testo2); font-size: 14px; }
+.timer-cifre { font-size: 72px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.timer.finito .timer-cifre { color: var(--accento); animation: lampeggia 1s infinite; }
+@keyframes lampeggia { 50% { opacity: .35; } }
+.timer-barra { height: 6px; background: var(--card2); border-radius: 99px; overflow: hidden; margin: 6px 0 12px; }
+#timer-progresso { height: 100%; width: 100%; background: var(--accento); transition: width .25s linear; }
+.timer-pulsanti { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; max-width: 480px; margin: 0 auto; }
+.timer-pulsanti .btn { min-height: 56px; font-size: 18px; }
+
+/* ===== Toast (messaggio a scomparsa) ===== */
+.toast {
+  position: fixed; left: 50%; top: calc(70px + env(safe-area-inset-top)); transform: translateX(-50%);
+  background: var(--oro); color: #2a1d00; font-weight: 700;
+  padding: 12px 18px; border-radius: 12px; z-index: 30; max-width: 90vw; text-align: center;
+}
+
+/* ===== Progressi ===== */
+.grafico { position: relative; height: 260px; }
+.pr-lista .riga { justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--bordo); }
+.pr-lista .riga:last-child { border-bottom: 0; }
+.pr-valore { color: var(--oro); font-weight: 700; white-space: nowrap; }
+
+/* ===== Barra di navigazione in basso ===== */
+.navbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+  display: flex;
+  height: calc(var(--nav-h) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  background: #14171d; border-top: 1px solid var(--bordo);
+}
+.navbar button {
+  flex: 1; border: 0; background: none; color: var(--testo2);
+  font-size: 13px; font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+}
+.navbar .ico { font-size: 22px; filter: grayscale(1); opacity: .7; }
+.navbar button.attivo { color: var(--accento); }
+.navbar button.attivo .ico { filter: none; opacity: 1; }
+
+/* quando il timer è aperto lasciamo spazio per vedere le ultime serie */
+body.con-timer { padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 260px); }

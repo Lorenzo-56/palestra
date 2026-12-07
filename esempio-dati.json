@@ -1,0 +1,2451 @@
+{
+    "schede":  {
+                   "lunedi":  [
+                                  {
+                                      "id":  "e1",
+                                      "nome":  "Chest press",
+                                      "attrezzo":  "macchina",
+                                      "recupero":  90
+                                  },
+                                  {
+                                      "id":  "e2",
+                                      "nome":  "Shoulder press",
+                                      "attrezzo":  "macchina",
+                                      "recupero":  90
+                                  },
+                                  {
+                                      "id":  "e3",
+                                      "nome":  "Croci ai cavi",
+                                      "attrezzo":  "macchina",
+                                      "recupero":  60
+                                  },
+                                  {
+                                      "id":  "e4",
+                                      "nome":  "Push-down tricipiti",
+                                      "attrezzo":  "macchina",
+                                      "recupero":  60
+                                  }
+                              ],
+                   "giovedi":  [
+                                   {
+                                       "id":  "e5",
+                                       "nome":  "Lat machine",
+                                       "attrezzo":  "macchina",
+                                       "recupero":  90
+                                   },
+                                   {
+                                       "id":  "e6",
+                                       "nome":  "Pulley basso",
+                                       "attrezzo":  "macchina",
+                                       "recupero":  90
+                                   },
+                                   {
+                                       "id":  "e7",
+                                       "nome":  "Curl con manubri",
+                                       "attrezzo":  "manubri",
+                                       "recupero":  60
+                                   },
+                                   {
+                                       "id":  "e8",
+                                       "nome":  "Trazioni assistite",
+                                       "attrezzo":  "macchina",
+                                       "recupero":  90
+                                   }
+                               ],
+                   "sabato":  [
+                                  {
+                                      "id":  "e9",
+                                      "nome":  "Leg press",
+                                      "attrezzo":  "macchina",
+                                      "recupero":  120
+                                  },
+                                  {
+                                      "id":  "e10",
+                                      "nome":  "Leg extension",
+                                      "attrezzo":  "macchina",
+                                      "recupero":  60
+                                  },
+                                  {
+                                      "id":  "e11",
+                                      "nome":  "Leg curl",
+                                      "attrezzo":  "macchina",
+                                      "recupero":  60
+                                  },
+                                  {
+                                      "id":  "e12",
+                                      "nome":  "Squat",
+                                      "attrezzo":  "bilanciere",
+                                      "recupero":  150
+                                  }
+                              ]
+               },
+    "allenamenti":  [
+                        {
+                            "id":  "demo0lunedi",
+                            "data":  "2026-09-28",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  40,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  41.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  42.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  25.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  26.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  12,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  12.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  13.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  20,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  20.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  21.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo0giovedi",
+                            "data":  "2026-10-01",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  45,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  46.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  47.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  40,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  41.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  42.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  10,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  10.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  11,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  30,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  29.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  28.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo0sabato",
+                            "data":  "2026-10-03",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  100,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  103.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  107.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  35,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  36.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  37.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  30,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  31.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  32.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo1lunedi",
+                            "data":  "2026-10-05",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  40,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  41.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  42.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  25.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  26.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  12,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  12.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  13.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  20,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  20.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  21.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo1giovedi",
+                            "data":  "2026-10-08",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  45,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  46.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  47.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  40,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  41.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  42.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  10,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  10.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  11,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  30,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  29.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  28.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo1sabato",
+                            "data":  "2026-10-10",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  100,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  103.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  107.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  35,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  36.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  37.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  30,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  31.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  32.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo2lunedi",
+                            "data":  "2026-10-12",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  42,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  43.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  44.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  26,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  26.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  27.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  14,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  14.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  15.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  21,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  21.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  22.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo2giovedi",
+                            "data":  "2026-10-15",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  48,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  49.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  50.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  42,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  43.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  44.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  11,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  11.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  12,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  29,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  28.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  27.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo2sabato",
+                            "data":  "2026-10-17",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  108,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  111.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  115.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  38,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  39.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  40.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  32,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  33.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  34.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  52,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  53.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  54.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo3lunedi",
+                            "data":  "2026-10-19",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  45,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  46.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  47.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  28,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  28.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  29.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  15,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  15.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  16.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  22,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  22.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  23.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo3giovedi",
+                            "data":  "2026-10-22",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  45,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  46.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  47.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  12,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  12.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  13,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  28,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  27.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  26.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo4lunedi",
+                            "data":  "2026-10-26",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  48,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  49.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  50.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  29,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  29.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  30.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  16,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  16.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  17.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  24,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  24.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  25.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo4giovedi",
+                            "data":  "2026-10-29",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  52,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  53.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  54.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  48,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  49.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  50.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  13,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  13.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  14,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  26,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  25.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  24.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo4sabato",
+                            "data":  "2026-10-31",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  122,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  125.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  129.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  42,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  43.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  44.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  38,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  39.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  40.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  58,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  59.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  60.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo5lunedi",
+                            "data":  "2026-11-02",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  30,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  30.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  31.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  18,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  18.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  19.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  25.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  26.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo5giovedi",
+                            "data":  "2026-11-05",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  55,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  56.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  57.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  14,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  14.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  15,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  24.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  23.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo5sabato",
+                            "data":  "2026-11-07",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  130,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  133.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  137.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  45,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  46.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  47.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  40,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  41.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  42.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  60,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  61.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  62.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo6lunedi",
+                            "data":  "2026-11-09",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  30,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  30.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  31.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  18,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  18.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  19.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  25.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  26.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo6giovedi",
+                            "data":  "2026-11-12",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  55,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  56.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  57.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  14,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  14.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  15,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  24.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  23.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo7giovedi",
+                            "data":  "2026-11-19",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  58,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  59.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  60.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  52,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  53.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  54.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  15,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  15.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  16,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  24,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  23.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  22.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo7sabato",
+                            "data":  "2026-11-21",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  138,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  141.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  145.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  48,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  49.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  50.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  42,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  43.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  44.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  62,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  63.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  64.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo8lunedi",
+                            "data":  "2026-11-23",
+                            "giorno":  "lunedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e1",
+                                                 "nome":  "Chest press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  55,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  56.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  57.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e2",
+                                                 "nome":  "Shoulder press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  32,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  32.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  33.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e3",
+                                                 "nome":  "Croci ai cavi",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  20,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  20.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  21.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e4",
+                                                 "nome":  "Push-down tricipiti",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  28,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  28.625,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  29.25,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo8giovedi",
+                            "data":  "2026-11-26",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  60,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  61.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  62.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  55,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  56.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  57.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  16,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  16.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  17,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  22,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  21.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  20.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo8sabato",
+                            "data":  "2026-11-28",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  145,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  148.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  152.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  50,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  51.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  52.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  45,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  46.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  47.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  65,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  66.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  67.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo9giovedi",
+                            "data":  "2026-12-03",
+                            "giorno":  "giovedi",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e5",
+                                                 "nome":  "Lat machine",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  62,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  63.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  64.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e6",
+                                                 "nome":  "Pulley basso",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  58,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  59.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  60.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e7",
+                                                 "nome":  "Curl con manubri",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  17,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  17.5,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  18,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e8",
+                                                 "nome":  "Trazioni assistite",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  21,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  20.375,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  19.75,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        },
+                        {
+                            "id":  "demo9sabato",
+                            "data":  "2026-12-05",
+                            "giorno":  "sabato",
+                            "esercizi":  [
+                                             {
+                                                 "esercizioId":  "e9",
+                                                 "nome":  "Leg press",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  13,
+                                                                   "kg":  152,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  155.75,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  159.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e10",
+                                                 "nome":  "Leg extension",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  52,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  53.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  54.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e11",
+                                                 "nome":  "Leg curl",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  48,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  10,
+                                                                   "kg":  49.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  9,
+                                                                   "kg":  50.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             },
+                                             {
+                                                 "esercizioId":  "e12",
+                                                 "nome":  "Squat",
+                                                 "serie":  [
+                                                               {
+                                                                   "reps":  12,
+                                                                   "kg":  68,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  11,
+                                                                   "kg":  69.25,
+                                                                   "fatta":  true
+                                                               },
+                                                               {
+                                                                   "reps":  8,
+                                                                   "kg":  70.5,
+                                                                   "fatta":  true
+                                                               }
+                                                           ]
+                                             }
+                                         ]
+                        }
+                    ],
+    "correnteId":  null
+}
