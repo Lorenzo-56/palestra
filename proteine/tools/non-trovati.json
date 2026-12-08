@@ -1,0 +1,10 @@
+[
+  { "nome": "Tofu", "motivo": "Assente dalle Tabelle CREA (cercato per nome nell'indice di 832 alimenti). Servirebbe una fonte alternativa (USDA FoodData Central) e per ora non l'ho consultata." },
+  { "nome": "Seitan", "motivo": "Assente dalle Tabelle CREA. Il valore dipende molto dalla ricetta/marca: serve il prodotto preciso (Open Food Facts) o la tabella USDA." },
+  { "nome": "Tempeh, edamame", "motivo": "Assenti dalle Tabelle CREA; non verificati su altre fonti." },
+  { "nome": "Skyr", "motivo": "Assente dalle Tabelle CREA. Il valore varia per marca: da inserire come alimento \"mio\" leggendo l'etichetta, oppure da Open Food Facts con un prodotto preciso." },
+  { "nome": "Proteine in polvere (whey, caseine, vegetali)", "motivo": "Non esiste un valore generico: ogni prodotto ha la sua etichetta. Va inserita come alimento \"mio\" (stato: confezionato) copiando i valori dalla confezione." },
+  { "nome": "Semi di chia, lino, zucca, sesamo, girasole", "motivo": "Assenti dalle Tabelle CREA (c'è solo l'olio di sesamo e di girasole); non verificati su altre fonti." },
+  { "nome": "Hummus, fiocchi di latte \"cottage\" di marca", "motivo": "Assenti dalle Tabelle CREA con questi nomi (c'è \"Fiocchi di formaggio magro\", già nel database)." },
+  { "nome": "USDA FoodData Central come seconda fonte", "motivo": "Con la chiave pubblica DEMO_KEY il servizio ha risposto 429 (limite di richieste superato) al primo tentativo, quindi non l'ho usato. Si può riprovare con una chiave personale gratuita." }
+]

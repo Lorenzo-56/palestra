@@ -1,0 +1,6 @@
+{
+  "name": "proteine",
+  "private": true,
+  "type": "module",
+  "description": "Nessuna dipendenza da installare. \"type\": \"module\" dice a Node che i file .js sono moduli ES (import/export), come nel browser."
+}
