@@ -16,6 +16,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 106500 «Pollo, petto, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106500"
@@ -46,6 +47,7 @@
     "nome": "porzione CREA",
     "grammi": 75.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 106506 «Pollo, petto, cotto, in padella» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106506"
@@ -76,6 +78,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 106410 «Pollo, fuso, senza pelle, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106410"
@@ -106,6 +109,7 @@
     "nome": "porzione CREA",
     "grammi": 85.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 106413 «Pollo, fuso, senza pelle, cotto, al forno» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106413"
@@ -136,6 +140,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 106850 «Tacchino, fesa, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106850"
@@ -166,6 +171,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 106856 «Tacchino, fesa, cotta, al forno» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106856"
@@ -196,6 +202,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 101160 «Bovino adulto o vitellone, fesa, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/101160"
@@ -226,6 +233,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 101180 «Bovino adulto o vitellone, girello, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/101180"
@@ -256,6 +264,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 101170 «Bovino adulto o vitellone, filetto, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/101170"
@@ -286,6 +295,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 101210 «Bovino adulto o vitellone, scamone, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/101210"
@@ -316,6 +326,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 101520 «Vitello, filetto, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/101520"
@@ -346,6 +357,7 @@
     "nome": "porzione CREA",
     "grammi": 83.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 101521 «Vitello, filetto, cotto in padella» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/101521"
@@ -376,6 +388,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 105210 «Maiale, lombo, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/105210"
@@ -406,6 +419,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 105236 «Maiale, bistecca, cotto, in padella» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/105236"
@@ -436,6 +450,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 107010 «Coniglio intero, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/107010"
@@ -466,6 +481,7 @@
     "nome": "porzione CREA",
     "grammi": 88.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 107019 «Coniglio, intero, cotto» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/107019"
@@ -496,6 +512,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 104030 «Agnello, coscio, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/104030"
@@ -526,6 +543,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 110400 «Prosciutto cotto» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/110400"
@@ -556,6 +574,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 110510 «Prosciutto crudo DOP, di Parma» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/110510"
@@ -586,6 +605,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 110020 «Bresaola della Valtellina IGP» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/110020"
@@ -616,6 +636,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 110800 «Speck dell'Alto Adige IGP» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/110800"
@@ -646,6 +667,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 110200 «Mortadella Bologna IGP» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/110200"
@@ -677,6 +699,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 110710 «Salsiccia di suino, fresca» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/110710"
@@ -707,6 +730,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 123550 «Tonno in salamoia, sgocciolato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123550"
@@ -737,6 +761,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 123610 «Tonno sott'olio, sgocciolato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123610"
@@ -767,6 +792,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 123500 «Tonno» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123500"
@@ -797,6 +823,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 122400 «Salmone» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/122400"
@@ -827,6 +854,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 122410 «Salmone, affumicato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/122410"
@@ -857,6 +885,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 121410 «Merluzzo o nasello» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121410"
@@ -887,6 +916,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 121423 «Merluzzo o nasello, surgelato, cotto, in forno» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121423"
@@ -917,6 +947,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 121720 «Orata, filetti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121720"
@@ -947,6 +978,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 123220 «Spigola d'allevamento, filetti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123220"
@@ -977,6 +1009,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 123000 «Sgombro o maccarello» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123000"
@@ -1007,6 +1040,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 124050 «Trota iridea d'allevamento, filetti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/124050"
@@ -1037,6 +1071,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 123100 «Sogliola» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123100"
@@ -1067,6 +1102,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 120010 «Acciuga o alice» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/120010"
@@ -1097,6 +1133,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 128100 «Gamberi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/128100"
@@ -1127,6 +1164,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 127100 «Calamaro» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/127100"
@@ -1157,6 +1195,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 127150 «Polpo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/127150"
@@ -1187,6 +1226,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 127170 «Vongola» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/127170"
@@ -1217,6 +1257,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 121490 «Merluzzo o nasello, bastoncini di pesce, surgelati» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121490"
@@ -1247,6 +1288,7 @@
     "nome": "1 uovo",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 181100 «Uova di gallina, intero» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/181100"
@@ -1278,6 +1320,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 181105 «Uova di gallina, intero, cotto, alla coque o sodo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/181105"
@@ -1309,6 +1352,7 @@
     "nome": "1 albume",
     "grammi": 35.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 182010 «Uova di gallina, albume» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/182010"
@@ -1340,6 +1384,7 @@
     "nome": "1 tuorlo",
     "grammi": 15.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 183010 «Uova di gallina, tuorlo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/183010"
@@ -1371,6 +1416,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 181117 «Uova di gallina, intero, cotto, a frittata o strapazzato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/181117"
@@ -1402,6 +1448,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 135010 «Latte di vacca, pastorizzato, intero» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/135010"
@@ -1432,6 +1479,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 135020 «Latte di vacca, pastorizzato, parzialmente scremato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/135020"
@@ -1462,6 +1510,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 135030 «Latte di vacca, pastorizzato, scremato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/135030"
@@ -1492,6 +1541,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 150010 «Yogurt, da latte intero» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/150010"
@@ -1522,6 +1572,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 151000 «Yogurt da latte, parzialmente scremato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/151000"
@@ -1552,6 +1603,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 152000 «Yogurt da latte, scremato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/152000"
@@ -1582,6 +1634,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 150030 «Yogurt greco, 0% lipidi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/150030"
@@ -1612,6 +1665,7 @@
     "nome": "porzione CREA",
     "grammi": 125.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 150020 «Yogurt greco, da latte intero» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/150020"
@@ -1642,6 +1696,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 166820 «Ricotta di vacca» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/166820"
@@ -1672,6 +1727,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 164820 «Mozzarella di vacca» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/164820"
@@ -1702,6 +1758,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 164811 «Mozzarella di bufala campana DOP» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/164811"
@@ -1732,6 +1789,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 166000 «Parmigiano Reggiano DOP» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/166000"
@@ -1763,6 +1821,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 162410 «Grana Padano, DOP» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/162410"
@@ -1793,6 +1852,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 166060 «Pecorino romano» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/166060"
@@ -1823,6 +1883,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 170010 «Fiocchi di formaggio magro» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/170010"
@@ -1853,6 +1914,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 164800 «Mascarpone» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/164800"
@@ -1883,6 +1945,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 166100 «Provolone» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/166100"
@@ -1913,6 +1976,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 167200 «Scamorza» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/167200"
@@ -1943,6 +2007,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 167250 «Stracchino» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/167250"
@@ -1974,6 +2039,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 162400 «Gorgonzola» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/162400"
@@ -2004,6 +2070,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 162020 «Fontina» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/162020"
@@ -2034,6 +2101,7 @@
     "nome": "porzione CREA",
     "grammi": 100.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 162010 «Fior di latte» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/162010"
@@ -2064,6 +2132,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 13.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004000 «Ceci, secchi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004000"
@@ -2094,6 +2163,7 @@
     "nome": "porzione CREA",
     "grammi": 290.0
    },
+   "fibra": 5.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004005 «Ceci, secchi, cotti, bolliti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004005"
@@ -2124,6 +2194,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 5.7,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004010 «Ceci, in scatola, scolati» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004010"
@@ -2154,6 +2225,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 13.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004500 «Lenticchie, secche» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004500"
@@ -2184,6 +2256,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 8.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004505 «Lenticchie, secche, cotte, bollite» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004505"
@@ -2214,6 +2287,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 4.2,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004510 «Lenticchie, in scatola, scolate» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004510"
@@ -2244,6 +2318,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 17.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004120 «Fagioli, Borlotti, secchi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004120"
@@ -2274,6 +2349,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 6.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004125 «Fagioli, Borlotti, secchi, cotti, bolliti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004125"
@@ -2304,6 +2380,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 17.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004200 «Fagioli, Cannellini, secchi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004200"
@@ -2334,6 +2411,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 7.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004205 «Fagioli, Cannellini, secchi, cotti, bolliti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004205"
@@ -2364,6 +2442,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 4.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004210 «Fagioli, Cannellini in scatola, scolati» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004210"
@@ -2394,6 +2473,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 6.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004700 «Piselli, freschi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004700"
@@ -2424,6 +2504,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 6.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004730 «Piselli, surgelati» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004730"
@@ -2454,6 +2535,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 15.7,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004710 «Piselli, secchi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004710"
@@ -2484,6 +2566,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 11.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004900 «Soia, secca» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004900"
@@ -2514,10 +2597,12 @@
     "nome": "porzione CREA",
     "grammi": 10.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004910 «Soia, isolato proteico» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004910"
    },
+   "note": "fibra: «tr» (tracce) nella fonte, usato 0",
    "letto": {
     "nomeFonte": "Soia, isolato proteico",
     "nomeInglese": "Soy, protein isolate",
@@ -2544,6 +2629,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 14.7,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004410 «Fave, secche» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004410"
@@ -2574,6 +2660,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 2.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 004600 «Lupini, ammollati» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004600"
@@ -2604,6 +2691,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 1.7,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000800 «Pasta di semola» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000800"
@@ -2634,6 +2722,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 0.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000805 «Pasta di semola, cotta, bollita» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000805"
@@ -2664,6 +2753,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 7.1,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000850 «Pasta di semola, integrale» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000850"
@@ -2694,6 +2784,7 @@
     "nome": "porzione CREA",
     "grammi": 180.0
    },
+   "fibra": 3.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000855 «Pasta di semola, integrale, cotta, bollita» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000855"
@@ -2724,6 +2815,7 @@
     "nome": "porzione CREA",
     "grammi": 70.0
    },
+   "fibra": 3.2,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000870 «Pasta all'uovo, secca» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000870"
@@ -2754,6 +2846,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 1.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000100 «Riso, brillato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000100"
@@ -2784,6 +2877,7 @@
     "nome": "porzione CREA",
     "grammi": 260.0
    },
+   "fibra": 0.2,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000105 «Riso, brillato, cotto, bollito» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000105"
@@ -2814,6 +2908,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 1.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000110 «Riso, integrale» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000110"
@@ -2844,6 +2939,7 @@
     "nome": "porzione CREA",
     "grammi": 250.0
    },
+   "fibra": 0.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000115 «Riso, integrale, cotto, bollito» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000115"
@@ -2874,6 +2970,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 0.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000120 «Riso, parboiled» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000120"
@@ -2904,6 +3001,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 6.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000020 «Farro perlato, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000020"
@@ -2934,6 +3032,7 @@
     "nome": "porzione CREA",
     "grammi": 185.0
    },
+   "fibra": 2.1,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000025 «Farro perlato, cotto, bollito» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000025"
@@ -2964,6 +3063,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 9.2,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000090 «Orzo perlato» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000090"
@@ -2994,6 +3094,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 12.2,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000096 «Quinoa, cruda» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000096"
@@ -3024,6 +3125,7 @@
     "nome": "porzione CREA",
     "grammi": 250.0
    },
+   "fibra": 3.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000097 «Quinoa, cotta, bollita» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000097"
@@ -3054,6 +3156,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 4.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000045 «Couscous, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000045"
@@ -3084,6 +3187,7 @@
     "nome": "porzione CREA",
     "grammi": 185.0
    },
+   "fibra": 2.7,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000046 «Couscous, cotto» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000046"
@@ -3114,6 +3218,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 8.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 003030 «Fiocchi d'avena» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/003030"
@@ -3144,6 +3249,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 3.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000530 «Pane bianco» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000530"
@@ -3174,6 +3280,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 6.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000550 «Pane di tipo integrale» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000550"
@@ -3204,6 +3311,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 3.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 001500 «Fette biscottate» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/001500"
@@ -3234,6 +3342,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 2.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 003020 «Corn flakes» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/003020"
@@ -3264,6 +3373,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 6.4,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 003040 «Muesli» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/003040"
@@ -3294,6 +3404,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 1.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000900 «Biscotti, frollini» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000900"
@@ -3324,6 +3435,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 3.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 002000 «Grissini» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/002000"
@@ -3354,6 +3466,7 @@
     "nome": "porzione CREA",
     "grammi": 50.0
    },
+   "fibra": 2.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 000720 «Pizza con pomodoro e mozzarella» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000720"
@@ -3384,6 +3497,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 1.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 006500 «Patate, crude» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006500"
@@ -3414,6 +3528,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 1.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 006515 «Patate, senza buccia, cotte, bollite» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006515"
@@ -3444,6 +3559,7 @@
     "nome": "porzione CREA",
     "grammi": 120.0
    },
+   "fibra": 1.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 006590 «Gnocchi di patate, crudi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006590"
@@ -3474,6 +3590,7 @@
     "nome": "porzione CREA",
     "grammi": 130.0
    },
+   "fibra": 1.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 006591 «Gnocchi di patate, cotti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006591"
@@ -3504,6 +3621,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 12.7,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 008540 «Mandorle dolci, secche» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008540"
@@ -3534,6 +3652,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 3.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 008560 «Noci» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008560"
@@ -3564,6 +3683,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 8.1,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 008550 «Nocciole, secche» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008550"
@@ -3594,6 +3714,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 10.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 008600 «Pistacchi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008600"
@@ -3624,6 +3745,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 10.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 008500 «Arachidi, tostate» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008500"
@@ -3654,6 +3776,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 3.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 008610 «Anacardi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008610"
@@ -3684,6 +3807,7 @@
     "nome": "porzione CREA",
     "grammi": 10.0
    },
+   "fibra": 6.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 009010 «Burro d'arachidi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/009010"
@@ -3714,6 +3838,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 3.1,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005110 «Broccolo a testa, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005110"
@@ -3744,6 +3869,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 1.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005700 «Spinaci, crudi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005700"
@@ -3774,6 +3900,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 2.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005705 «Spinaci, cotti, bolliti» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005705"
@@ -3804,6 +3931,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 1.2,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005730 «Zucchine, crude» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005730"
@@ -3834,6 +3962,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 1.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 006600 «Pomodori, da insalata, freschi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006600"
@@ -3864,6 +3993,7 @@
     "nome": "porzione CREA",
     "grammi": 80.0
    },
+   "fibra": 1.5,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005410 «Lattuga, fresca» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005410"
@@ -3894,6 +4024,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 3.1,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005150 «Carote, crude» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005150"
@@ -3924,6 +4055,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 0.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005220 «Cetrioli, freschi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005220"
@@ -3954,6 +4086,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 1.9,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005630 «Peperoni, rossi, crudi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005630"
@@ -3984,6 +4117,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 2.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005500 «Melanzane, crude» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005500"
@@ -4014,6 +4148,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 2.4,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 005160 «Cavolfiore, crudo» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005160"
@@ -4044,6 +4179,7 @@
     "nome": "porzione CREA",
     "grammi": 200.0
    },
+   "fibra": 2.3,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 006000 «Funghi coltivati, prataioli, crudi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006000"
@@ -4074,6 +4210,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 1.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 007510 «Banane, fresche» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007510"
@@ -4104,6 +4241,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 2.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 007120 «Mele, fresche, con buccia» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007120"
@@ -4135,6 +4273,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 1.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 008000 «Arance, fresche» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008000"
@@ -4165,6 +4304,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 1.6,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 007730 «Fragole, fresche» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007730"
@@ -4195,6 +4335,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 2.2,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 007570 «Kiwi, freschi» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007570"
@@ -4225,6 +4366,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 3.8,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 007260 «Pere, fresche, senza buccia» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007260"
@@ -4255,6 +4397,7 @@
     "nome": "porzione CREA",
     "grammi": 150.0
    },
+   "fibra": 1.4,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 007390 «Uva, bianca, fresca» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007390"
@@ -4285,6 +4428,7 @@
     "nome": "porzione CREA",
     "grammi": 10.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 009210 «Olio di oliva extra vergine» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/009210"
@@ -4315,6 +4459,7 @@
     "nome": "porzione CREA",
     "grammi": 10.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 190010 «Burro» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/190010"
@@ -4345,6 +4490,7 @@
     "nome": "porzione CREA",
     "grammi": 20.0
    },
+   "fibra": 0.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 210010 «Miele» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/210010"
@@ -4375,6 +4521,7 @@
     "nome": "porzione CREA",
     "grammi": 30.0
    },
+   "fibra": 8.0,
    "fonte": {
     "testo": "CREA, Tabelle di composizione degli alimenti, cod. 203020 «Cioccolato, fondente» (valori per 100 g di parte edibile)",
     "link": "https://www.alimentinutrizione.it/tabelle-nutrizionali/203020"

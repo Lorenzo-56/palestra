@@ -9,14 +9,20 @@
 // un errore di battitura o una colonna sbagliata si nota subito perché i
 // macro devono "tornare" con le calorie. Usiamo i fattori di Atwater:
 //     1 g proteine = 4 kcal, 1 g carboidrati = 4 kcal, 1 g grassi = 9 kcal
+// + 2 kcal per ogni g di fibra. Le Tabelle CREA calcolano le kcal contando
+// anche l'energia della fibra (nelle verdure e nei legumi cotti la differenza
+// supera il 10%): lo abbiamo misurato sui dati, vedi DA_VERIFICARE.md.
+// I carboidrati delle tabelle sono "disponibili", cioè NON includono la fibra,
+// quindi non la contiamo due volte.
 // =====================================================================
 
 export const TOLLERANZA_KCAL = 0.10; // 10%: le tabelle usano fattori un po' diversi (es. Southgate)
+export const KCAL_PER_G_FIBRA = 2;
 export const STATI = ['crudo', 'cotto', 'confezionato'];
 
-/** Calorie "attese" dai macro per 100 g. */
+/** Calorie "attese" dai macro per 100 g. La fibra è facoltativa (se manca vale 0). */
 export function kcalAttese(a) {
-  return 4 * a.proteine + 4 * a.carboidrati + 9 * a.grassi;
+  return 4 * a.proteine + 4 * a.carboidrati + 9 * a.grassi + KCAL_PER_G_FIBRA * (a.fibra ?? 0);
 }
 
 /**
@@ -45,7 +51,11 @@ export function controllaCoerenza(a) {
     errori.push(`proteine + carboidrati + grassi = ${somma.toFixed(1)} g, più di 100 g`);
   }
 
-  // 3) le kcal devono essere vicine a 4P + 4C + 9G (tolleranza 10%)
+  if (a.fibra !== undefined && (typeof a.fibra !== 'number' || !Number.isFinite(a.fibra) || a.fibra < 0)) {
+    errori.push(`fibra non valida (${a.fibra})`);
+  }
+
+  // 3) le kcal devono essere vicine a 4P + 4C + 9G + 2F (tolleranza 10%)
   const attese = kcalAttese(a);
   let scostamento;
   if (attese === 0) {
@@ -55,7 +65,7 @@ export function controllaCoerenza(a) {
   }
   if (Math.abs(scostamento) > TOLLERANZA_KCAL) {
     const pct = Number.isFinite(scostamento) ? `${(scostamento * 100).toFixed(1)}%` : 'non confrontabile';
-    errori.push(`kcal dichiarate ${a.kcal} ma 4P+4C+9G = ${attese.toFixed(1)} (scostamento ${pct}, tolleranza ${TOLLERANZA_KCAL * 100}%)`);
+    errori.push(`kcal dichiarate ${a.kcal} ma 4P+4C+9G+2F = ${attese.toFixed(1)} (scostamento ${pct}, tolleranza ${TOLLERANZA_KCAL * 100}%)`);
   }
   return { ok: errori.length === 0, errori, kcalAttese: attese, scostamento };
 }
