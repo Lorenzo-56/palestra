@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport-fit=cover: usa tutto lo schermo anche sui telefoni con la "tacca" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1115">
+  <meta name="color-scheme" content="dark">
+  <title>Proteine – diario alimentare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Proteine</h1>
+  </header>
+
+  <!-- Nota sempre visibile (il testo lo scrive js/ui/app.js: più evidente sotto i 18 anni) -->
+  <aside id="nota" class="nota" role="note"></aside>
+
+  <!-- Avvisi di caricamento (es. dati rovinati) -->
+  <div id="avviso" class="avviso nascosto" role="alert"></div>
+
+  <!-- tabindex="-1": permette di spostare il focus qui quando si cambia schermata (utile con lo screen reader) -->
+  <main id="vista" tabindex="-1">
+    <p class="caricamento">Caricamento…</p>
+  </main>
+
+  <nav class="navbar" aria-label="Sezioni">
+    <a href="#/oggi" data-vista="oggi"><span class="ico" aria-hidden="true">🍽️</span>Oggi</a>
+    <a href="#/profilo" data-vista="profilo"><span class="ico" aria-hidden="true">👤</span>Profilo</a>
+  </nav>
+
+  <div id="toast" class="toast nascosto" role="status" aria-live="polite"></div>
+
+  <!-- type="module": il file può usare import/export. Funziona solo da un server (http://), non aprendo il file con doppio clic. -->
+  <script type="module" src="js/ui/app.js"></script>
+</body>
+</html>

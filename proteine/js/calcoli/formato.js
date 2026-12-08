@@ -52,3 +52,13 @@ const DATA_BREVE = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'sh
 export const dataLunga = iso => DATA_LUNGA.format(daISO(iso));
 /** "2026-12-08" → "8 dic" */
 export const dataBreve = iso => DATA_BREVE.format(daISO(iso));
+
+/**
+ * Nome dell'alimento CON lo stato, sempre insieme: "Petto di pollo, crudo".
+ * Crudo e cotto sono alimenti diversi (100 g di pasta cruda ≠ 100 g di pasta cotta):
+ * l'interfaccia non deve mai mostrare il nome senza lo stato.
+ */
+export const etichettaAlimento = a => `${a.nome}, ${a.stato}`;
+
+/** Avviso breve da mostrare quando si inserisce una quantità. */
+export const AVVISO_STATO = "Pesa l'alimento nello stato indicato (crudo = prima della cottura, cotto = dopo).";

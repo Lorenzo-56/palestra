@@ -14,6 +14,14 @@ import { STATI, kcalAttese, TOLLERANZA_KCAL } from '../calcoli/coerenza.js';
 export const SCHEMA_VERSION = 1;
 export const PASTI = ['colazione', 'pranzo', 'cena', 'spuntino'];
 export const SESSI = ['maschio', 'femmina'];
+export const ETICHETTE_PASTI = { colazione: 'Colazione', pranzo: 'Pranzo', cena: 'Cena', spuntino: 'Spuntino' };
+
+/** Limiti accettati per il profilo: li usano sia la validazione dell'import sia il modulo del profilo. */
+export const LIMITI_PROFILO = {
+  peso: { min: 20, max: 400, unita: 'kg', etichetta: 'Peso' },
+  altezza: { min: 100, max: 250, unita: 'cm', etichetta: 'Altezza' },
+  eta: { min: 10, max: 110, unita: 'anni', etichetta: 'Età' },
+};
 
 /** Dati di un'installazione nuova. Tutto ciò che non si sa è null: mai numeri inventati. */
 export function datiVuoti() {
@@ -103,9 +111,7 @@ export function validaDati(d, { idUfficiali = [] } = {}) {
   if (!p || typeof p !== 'object') err('profilo', 'manca o non è un oggetto');
   else {
     const intervallo = (nome, v, min, max) => { if (!(v === null || (eNum(v) && v >= min && v <= max))) err(`profilo.${nome}`, `deve essere vuoto oppure un numero tra ${min} e ${max}`); };
-    intervallo('peso', p.peso, 20, 400);
-    intervallo('altezza', p.altezza, 100, 250);
-    intervallo('eta', p.eta, 10, 110);
+    for (const [k, l] of Object.entries(LIMITI_PROFILO)) intervallo(k, p[k], l.min, l.max);
     if (!(p.sesso === null || SESSI.includes(p.sesso))) err('profilo.sesso', `deve essere vuoto o uno tra: ${SESSI.join(', ')}`);
     if (!(p.attivita === null || p.attivita in ATTIVITA)) err('profilo.attivita', `deve essere vuoto o uno tra: ${Object.keys(ATTIVITA).join(', ')}`);
     const o = p.obiettivi;

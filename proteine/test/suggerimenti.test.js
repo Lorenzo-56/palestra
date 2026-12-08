@@ -35,15 +35,22 @@ test('i grammi sono arrotondati a 5 g: 30 g di proteine con pollo = 128,8 g → 
   vicino(s[0].proteine, 23.3 * 1.3);   // proteine calcolate dai grammi arrotondati
 });
 
-test('niente porzioni assurde: 175 g di proteine con il tonno servirebbero ~700 g → massimo 100 g (2 porzioni) e "copre: false"', () => {
+test('niente porzioni assurde: 175 g di proteine con il tonno servirebbero ~700 g → massimo 75 g (1,5 porzioni) e "copre: false"', () => {
   const s = suggerisci({ mancanti: 175, alimenti: DB, preferiti: ['tonno'] });
   assert.equal(s[0].alimento.id, 'tonno');
-  assert.equal(s[0].grammi, 100);
+  assert.equal(s[0].grammi, 75);
   assert.equal(s[0].copre, false);
   for (const x of s) {
     assert.equal(x.grammi % 5, 0);
-    assert.ok(x.grammi <= 2 * x.alimento.porzione.grammi);
+    assert.ok(x.grammi <= 1.5 * x.alimento.porzione.grammi);
   }
+});
+
+test('il massimo si arrotonda per difetto: porzione 85 g → al massimo 125 g, non 130 g', () => {
+  const fuso = alim('fuso', 'Carne', 18.5, 85);
+  const s = suggerisci({ mancanti: 100, alimenti: [fuso] });
+  assert.equal(s[0].grammi, 125);
+  assert.ok(s[0].grammi <= 1.5 * 85);
 });
 
 test('esclude alimenti poco proteici, condimenti e dolci', () => {
@@ -60,11 +67,18 @@ test('ordine: preferiti prima dei recenti, recenti prima degli altri', () => {
 });
 
 test('senza preferenze: prima chi copre tutto con una porzione realistica, poi chi copre solo in parte', () => {
-  // mancano 40 g: il pollo (170 g) copre tutto; tonno, parmigiano, scamorza e lenticchie arriverebbero a 100 g e non basterebbero
-  const s = suggerisci({ mancanti: 40, alimenti: DB, max: 3 });
+  // mancano 30 g: il pollo (130 g) copre tutto; tonno, parmigiano, scamorza e lenticchie arriverebbero a 75 g e non basterebbero
+  const s = suggerisci({ mancanti: 30, alimenti: DB, max: 3 });
   assert.equal(s[0].alimento.id, 'pollo');
   assert.equal(s[0].copre, true);
   assert.ok(s.slice(1).every(x => x.copre === false));
+});
+
+test('tra quelli che coprono solo in parte vengono prima quelli che portano più proteine', () => {
+  // 175 g mancanti: nessuno copre. Con 75 g di tonno si portano 18,8 g; con 75 g di pollo (max 150 g) ne arrivano 35.
+  const s = suggerisci({ mancanti: 175, alimenti: DB, max: 4 });
+  assert.ok(s.every(x => !x.copre));
+  for (let i = 1; i < s.length; i++) assert.ok(s[i - 1].proteine >= s[i].proteine, `${s[i - 1].alimento.id} prima di ${s[i].alimento.id}`);
 });
 
 test('al massimo un suggerimento per categoria (non tre formaggi)', () => {
@@ -95,7 +109,7 @@ test('con il database vero: tutti i suggerimenti rispettano le regole', () => {
     assert.ok(s.length > 0, `mancanti ${mancanti}`);
     for (const x of s) {
       assert.equal(x.grammi % 5, 0);
-      assert.ok(x.grammi >= 5 && x.grammi <= 2 * x.alimento.porzione.grammi, `${x.alimento.id} ${x.grammi} g`);
+      assert.ok(x.grammi >= 5 && x.grammi <= 1.5 * x.alimento.porzione.grammi, `${x.alimento.id} ${x.grammi} g`);
       assert.ok(x.alimento.proteine >= 10);
       assert.ok(!CATEGORIE_ESCLUSE.includes(x.alimento.categoria));
     }

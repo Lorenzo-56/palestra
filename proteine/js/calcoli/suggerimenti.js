@@ -6,14 +6,15 @@
 //  2. Candidati: alimenti con almeno 10 g di proteine per 100 g, esclusi
 //     condimenti e dolci (non ha senso "mangia 30 g di burro per le proteine").
 //  3. Per ogni candidato: grammi = proteine mancanti / proteine per g, arrotondati a 5 g.
-//     Per restare realistici la quantità sta tra ¼ e 2 volte la porzione tipica
+//     Per restare realistici la quantità sta tra ¼ e 1,5 volte la porzione tipica
 //     dell'alimento. Se servirebbe di più (es. 700 g di tonno) si propone il
 //     massimo realistico e si segna `copre: false` ("copre solo una parte").
 //  4. Ordine: prima i preferiti, poi quelli mangiati di recente (il più recente
 //     per primo), poi gli altri. Dentro ogni gruppo vengono prima gli alimenti che
-//     coprono TUTTO il fabbisogno con una porzione realistica, poi quelli la cui
-//     quantità è più vicina alla porzione tipica, poi quelli più proteici, infine
-//     l'id (ordine alfabetico: serve a rendere il risultato sempre uguale).
+//     coprono TUTTO il fabbisogno con una porzione realistica (tra questi, quelli la
+//     cui quantità è più vicina alla porzione tipica); poi quelli che coprono solo
+//     in parte (tra questi, quelli che portano PIÙ proteine); infine l'id
+//     (ordine alfabetico: serve a rendere il risultato sempre uguale).
 //     (Ordinare solo per densità proteica premierebbe i concentrati, es. 20 g di
 //     isolato di soia che coprono poco: l'abbiamo provato e dava suggerimenti strani.)
 //  5. Al massimo un suggerimento per categoria (così non ricevi tre formaggi).
@@ -25,10 +26,12 @@ export const SOGLIA_MANCANTI_G = 5;
 export const DENSITA_MIN_G_100G = 10;
 export const CATEGORIE_ESCLUSE = ['Condimenti', 'Dolci e snack'];
 export const PASSO_G = 5;
-const MAX_PORZIONI = 2;
+const MAX_PORZIONI = 1.5;
 const MIN_PORZIONI = 0.25;
 
 const arrotonda5 = g => Math.round(g / PASSO_G) * PASSO_G;
+// Il LIMITE massimo va arrotondato per difetto: arrotondando al più vicino, 1,5 × 85 g = 127,5 g diventerebbe 130 g e supererebbe il limite.
+const difetto5 = g => Math.floor(g / PASSO_G) * PASSO_G;
 
 /**
  * Id degli alimenti mangiati negli ultimi `giorni` giorni (oggi compreso),
@@ -74,7 +77,7 @@ export function suggerisci({ mancanti, alimenti, preferiti = [], recenti = [], m
     if (!(porzione > 0)) continue; // senza porzione tipica non sappiamo cos'è "realistico"
 
     const minG = Math.max(PASSO_G, arrotonda5(porzione * MIN_PORZIONI));
-    const maxG = Math.max(minG, arrotonda5(porzione * MAX_PORZIONI));
+    const maxG = Math.max(minG, difetto5(porzione * MAX_PORZIONI));
     const servono = (mancanti * 100) / a.proteine; // grammi che coprirebbero tutto
     const copre = servono <= maxG;
     const grammi = Math.min(maxG, Math.max(minG, arrotonda5(servono)));
@@ -92,7 +95,9 @@ export function suggerisci({ mancanti, alimenti, preferiti = [], recenti = [], m
     x.tier - y.tier ||
     x.pos - y.pos ||
     Number(y.copre) - Number(x.copre) ||
-    Math.abs(x.grammi - x.alimento.porzione.grammi) - Math.abs(y.grammi - y.alimento.porzione.grammi) ||
+    (x.copre
+      ? Math.abs(x.grammi - x.alimento.porzione.grammi) - Math.abs(y.grammi - y.alimento.porzione.grammi)
+      : y.proteine - x.proteine) ||
     y.alimento.proteine - x.alimento.proteine ||
     x.alimento.id.localeCompare(y.alimento.id));
 

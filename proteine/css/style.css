@@ -1,0 +1,166 @@
+/* =====================================================================
+   style.css — tema scuro, mobile-first.
+   "Mobile-first" = gli stili base sono quelli per il telefono; per gli
+   schermi larghi si aggiunge qualcosa in fondo con @media (min-width: …).
+   Colori: ho scelto coppie testo/sfondo con contrasto alto (almeno 4,5:1,
+   il minimo delle linee guida WCAG AA per il testo normale).
+   ===================================================================== */
+:root {
+  --sfondo: #0f1115;
+  --superficie: #181b22;
+  --superficie-2: #232836;
+  --bordo: #3a4256;
+  --testo: #eceef2;
+  --testo-2: #aab1bf;       /* testo secondario: ~7:1 sul fondo scuro */
+  --accento: #4cc38a;
+  --accento-scuro: #0a1a12; /* testo sopra l'accento */
+  --nota: #f2c879;
+  --focus: #8ab4ff;
+  --raggio: 14px;
+  --tocco: 44px;            /* dimensione minima di un'area toccabile */
+  --nav: 64px;
+}
+* { box-sizing: border-box; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--sfondo); color: var(--testo);
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-bottom: calc(var(--nav) + env(safe-area-inset-bottom) + 12px);
+}
+h1, h2, h3 { line-height: 1.2; margin: 0; }
+p { margin: 0 0 .5rem; }
+a { color: #9ccfff; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.nascosto { display: none !important; }
+.solo-lettori { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- struttura ---- */
+.topbar { padding: calc(10px + env(safe-area-inset-top)) 16px 6px; }
+.topbar h1 { font-size: 1.25rem; }
+main { max-width: 640px; margin: 0 auto; padding: 8px 14px 24px; outline: none; }
+.caricamento { color: var(--testo-2); }
+
+/* ---- nota di sicurezza (sempre visibile) ---- */
+.nota { margin: 0 14px; max-width: 612px; font-size: .85rem; color: var(--testo-2); border-left: 3px solid var(--nota); padding: 4px 10px; }
+@media (min-width: 668px) { .nota { margin: 0 auto; } }
+.nota-minorenne {
+  font-size: .95rem; color: var(--testo); background: #2a2415; border: 2px solid var(--nota); border-radius: var(--raggio); padding: 10px 12px;
+}
+.nota-minorenne strong { color: var(--nota); }
+.avviso { max-width: 612px; margin: 8px auto; padding: 10px 12px; background: #2a2415; border: 1px solid var(--nota); border-radius: var(--raggio); font-size: .9rem; }
+.avviso .btn { margin-top: 6px; }
+
+/* ---- schede ---- */
+.card { background: var(--superficie); border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 14px; margin: 12px 0; }
+.card h2 { font-size: 1.05rem; margin-bottom: 8px; }
+.card h3 { font-size: .95rem; }
+.piccolo { font-size: .85rem; color: var(--testo-2); }
+.grande { font-size: 2rem; font-weight: 700; letter-spacing: -.5px; }
+.riga { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+
+/* ---- pulsanti (tutti alti almeno 44 px) ---- */
+.btn {
+  min-height: var(--tocco); min-width: var(--tocco); padding: 8px 16px; border-radius: 12px;
+  border: 1px solid var(--bordo); background: var(--superficie-2); color: var(--testo);
+  font: inherit; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+}
+.btn:hover { border-color: #55607a; }
+.btn-primario { background: var(--accento); color: var(--accento-scuro); border-color: var(--accento); }
+.btn-primario:hover { filter: brightness(1.08); }
+.btn-testo { background: transparent; border-color: transparent; color: #9ccfff; }
+.btn-pericolo { color: #ffb4a8; border-color: #6b3b36; }
+.btn[disabled] { opacity: .5; cursor: not-allowed; }
+
+/* ---- navigazione del giorno ---- */
+.giorno { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; }
+.giorno h2 { font-size: 1.1rem; text-align: center; flex: 1; }
+.giorno h2::first-letter { text-transform: uppercase; }   /* "martedì 8 dicembre" → "Martedì 8 dicembre" */
+.giorno .oggi-link { text-align: center; margin-top: 2px; }
+
+/* ---- barre di avanzamento ---- */
+.barra { position: relative; height: 14px; border-radius: 7px; background: var(--superficie-2); overflow: hidden; margin: 8px 0 6px; }
+.barra-fascia { position: absolute; top: 0; bottom: 0; background: #4b5f86; border-left: 2px solid var(--testo); border-right: 2px solid var(--testo); }   /* l'intervallo obiettivo: tacche bianche ai due estremi (contrasto > 3:1) */
+.barra-riempimento { position: absolute; top: 3px; bottom: 3px; left: 0; background: var(--accento); border-radius: 4px; transition: width .25s; }
+@media (prefers-reduced-motion: reduce) { .barra-riempimento { transition: none; } }
+.legenda-barra { display: flex; justify-content: space-between; font-size: .8rem; color: var(--testo-2); }
+.macro-riga { display: flex; justify-content: space-between; padding: 8px 0; border-top: 1px solid var(--bordo); }
+.macro-riga:first-of-type { border-top: 0; }
+
+/* ---- suggerimenti ---- */
+.idee { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.idea { width: 100%; text-align: left; justify-content: flex-start; flex-direction: column; align-items: flex-start; gap: 2px; font-weight: 500; }
+.idea strong { font-weight: 700; }
+
+/* ---- pasti e voci ---- */
+.pasto-testa { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.pasto-testa .tot { color: var(--testo-2); font-size: .85rem; }
+.voci { list-style: none; margin: 6px 0 0; padding: 0; }
+.voce {
+  width: 100%; min-height: var(--tocco); text-align: left; background: transparent; color: inherit; border: 0; border-top: 1px solid var(--bordo);
+  padding: 8px 2px; font: inherit; cursor: pointer; display: block;
+}
+.voci li:first-child .voce { border-top: 0; }
+.voce:hover { background: var(--superficie-2); }
+.voce-nome { display: block; font-weight: 600; }
+.voce-dettaglio { display: block; font-size: .85rem; color: var(--testo-2); }
+.vuoto { color: var(--testo-2); font-size: .9rem; margin: 6px 0 0; }
+
+/* ---- dialogo (foglio che sale dal basso) ---- */
+dialog.foglio {
+  width: min(100%, 560px); max-width: 100%; margin: auto auto 0; max-height: 92vh; overflow-y: auto;
+  border: 1px solid var(--bordo); border-bottom: 0; border-radius: 18px 18px 0 0; background: var(--superficie); color: var(--testo);
+  padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+}
+@media (min-width: 668px) { dialog.foglio { margin: auto; border-radius: 18px; border-bottom: 1px solid var(--bordo); } }
+dialog.foglio::backdrop { background: rgba(0, 0, 0, .65); }
+.foglio-testa { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.foglio-testa h2 { font-size: 1.1rem; }
+
+/* ---- campi dei moduli ---- */
+.campo { margin: 12px 0; }
+.campo label, .campo .etichetta { display: block; font-weight: 600; margin-bottom: 4px; }
+.campo input, .campo select {
+  width: 100%; min-height: var(--tocco); padding: 8px 12px; border-radius: 12px; border: 1px solid var(--bordo);
+  background: var(--sfondo); color: var(--testo); font: inherit;
+}
+.campo input[aria-invalid="true"] { border-color: #ff8a7a; }
+.campo .aiuto { font-size: .85rem; color: var(--testo-2); margin-top: 3px; }
+.campo .errore { font-size: .9rem; color: #ffb4a8; margin-top: 3px; }
+.coppia { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: end; }   /* se un'etichetta va a capo, i due campi restano allineati in basso */
+.azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.azioni .btn-primario { flex: 1; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.anteprima { background: var(--superficie-2); border-radius: 12px; padding: 10px 12px; margin-top: 12px; font-size: .95rem; }
+.avviso-stato { border-left: 3px solid var(--nota); padding: 6px 10px; margin: 8px 0; font-size: .9rem; background: #1d1b14; border-radius: 0 10px 10px 0; }
+
+/* ---- ricerca alimenti ---- */
+.elenco-alimenti { list-style: none; margin: 10px 0 0; padding: 0; }
+.alimento-riga { display: flex; align-items: stretch; border-top: 1px solid var(--bordo); }
+.alimento-riga:first-child { border-top: 0; }
+.alimento-scelta { flex: 1; text-align: left; background: transparent; border: 0; color: inherit; font: inherit; padding: 8px 4px; min-height: var(--tocco); cursor: pointer; }
+.alimento-scelta:hover { background: var(--superficie-2); }
+.stella { background: transparent; border: 0; color: var(--testo-2); font-size: 1.4rem; cursor: pointer; min-width: var(--tocco); min-height: var(--tocco); }
+.stella[aria-pressed="true"] { color: #ffd166; }
+.etichetta-uso { font-size: .75rem; color: var(--accento); margin-left: 6px; }
+
+/* ---- navigazione in basso ---- */
+.navbar {
+  position: fixed; left: 0; right: 0; bottom: 0; display: flex; background: var(--superficie); border-top: 1px solid var(--bordo);
+  padding-bottom: env(safe-area-inset-bottom); z-index: 5;
+}
+.navbar a {
+  flex: 1; min-height: var(--nav); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  color: var(--testo-2); text-decoration: none; font-size: .8rem; font-weight: 600;
+}
+.navbar a[aria-current="page"] { color: var(--accento); }
+.navbar .ico { font-size: 1.3rem; }
+
+.toast {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(var(--nav) + env(safe-area-inset-bottom) + 14px);
+  background: #e8eaed; color: #0f1115; padding: 10px 16px; border-radius: 12px; font-weight: 600; z-index: 20; max-width: calc(100% - 28px);
+}
+details { margin-top: 8px; }
+summary { cursor: pointer; min-height: var(--tocco); display: flex; align-items: center; color: #9ccfff; font-weight: 600; }
+ul.fonti { padding-left: 1.1rem; font-size: .9rem; }
+ul.fonti li { margin-bottom: 6px; }
+ul.fonti a { display: inline-flex; align-items: center; min-height: var(--tocco); }   /* link comodi da toccare */
