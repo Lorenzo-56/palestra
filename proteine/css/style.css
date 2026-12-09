@@ -164,3 +164,28 @@ summary { cursor: pointer; min-height: var(--tocco); display: flex; align-items:
 ul.fonti { padding-left: 1.1rem; font-size: .9rem; }
 ul.fonti li { margin-bottom: 6px; }
 ul.fonti a { display: inline-flex; align-items: center; min-height: var(--tocco); }   /* link comodi da toccare */
+
+/* ---- tappa 4: barra con 6 voci, chip, tabelle, grafici, lista della spesa ---- */
+.navbar a { min-width: 0; font-size: .7rem; padding: 0 2px; }
+.navbar .ico { font-size: 1.2rem; }
+.chip[aria-pressed="true"] { background: var(--accento); color: var(--accento-scuro); border-color: var(--accento); }
+.tabella { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: .95rem; }
+.tabella caption { text-align: left; color: var(--testo-2); font-size: .85rem; padding-bottom: 4px; }
+.tabella th, .tabella td { padding: 6px 8px; border-top: 1px solid var(--bordo); text-align: left; }
+.tabella thead th { border-top: 0; color: var(--testo-2); font-weight: 600; }
+.tabella tbody th { font-weight: 600; white-space: nowrap; }
+.scorri { overflow-x: auto; }
+.grafico { position: relative; height: 220px; }
+.voci-semplici { margin: 6px 0; padding-left: 1.1rem; font-size: .95rem; }
+.riga-semplice { display: flex; align-items: center; justify-content: space-between; gap: 8px; border-top: 1px solid var(--bordo); min-height: var(--tocco); padding: 4px 0; }
+.voci li:first-child.riga-semplice { border-top: 0; }
+.spesa { list-style: none; margin: 8px 0 0; padding: 0; }
+.spunta { display: flex; align-items: center; gap: 12px; min-height: var(--tocco); padding: 6px 2px; border-top: 1px solid var(--bordo); cursor: pointer; }
+.spesa li:first-child .spunta { border-top: 0; }
+.spunta input { width: 24px; height: 24px; flex: none; accent-color: var(--accento); }
+.spunta input:checked + span { text-decoration: line-through; color: var(--testo-2); }
+.errore-blocco { border: 1px solid #6b3b36; background: #2a1a18; color: #ffd9d3; border-radius: 12px; padding: 10px 12px; margin-top: 8px; }
+.errore-blocco ul { margin: 6px 0 0; padding-left: 1.1rem; }
+a.btn { text-decoration: none; }
+.campo input[type="date"], .campo input[type="file"] { min-height: var(--tocco); }
+.campo input[type="file"] { padding: 8px; }

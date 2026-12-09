@@ -52,3 +52,13 @@ export function seriePeso({ pesate, finoA, giorni }) {
 
 /** Media dei pesi presenti nella serie (null se nessuna pesata). */
 export const mediaPeso = serie => media(serie.filter(r => r.peso !== null).map(r => r.peso));
+
+/**
+ * Aggiunge (o sostituisce) la pesata di un giorno. Restituisce una NUOVA lista ordinata per data:
+ * una sola pesata per giorno (come richiede la validazione dell'import).
+ * Il peso deve essere nei limiti del profilo (20–400 kg).
+ */
+export function conPesata(pesate, data, peso) {
+  if (!(Number.isFinite(peso) && peso >= 20 && peso <= 400)) throw new RangeError(`Peso non valido: ${peso}`);
+  return [...pesate.filter(p => p.data !== data), { data, peso }].sort((a, b) => a.data.localeCompare(b.data));
+}

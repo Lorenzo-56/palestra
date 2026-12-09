@@ -59,3 +59,10 @@ export function nuovoId() {
   if (globalThis.crypto?.randomUUID) return globalThis.crypto.randomUUID();
   return Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
 }
+
+/** Cancella TUTTO ciò che l'app ha salvato, copia di sicurezza compresa. Il database ufficiale (un file dell'app) non c'entra. */
+export function cancellaTutto(archivio = archivioPredefinito()) {
+  if (!archivio) return { ok: false, errore: 'Archivio non disponibile.' };
+  try { archivio.removeItem(CHIAVE); archivio.removeItem(CHIAVE_COPIA); return { ok: true }; }
+  catch { return { ok: false, errore: 'Non sono riuscito a cancellare i dati.' }; }
+}

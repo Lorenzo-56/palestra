@@ -26,8 +26,11 @@ const GRAMMI_MAX = 10000;
  * @param {object} [p.alimento]   se già noto (es. da un suggerimento) si salta la ricerca
  * @param {number} [p.grammi]     quantità precompilata
  * @param {object} [p.voce]       voce del diario da MODIFICARE (anziché crearne una)
+ * @param {Function} [p.alSalva]  MODO "SCEGLI SOLO": invece di scrivere nel diario chiama alSalva(alimento, grammi).
+ *                                Serve a chi costruisce un pasto salvato: stesso foglio, destinazione diversa.
+ * @param {Function} [p.alElimina] in modo "scegli solo", se presente mostra "Rimuovi" per togliere l'alimento dall'elenco
  */
-export function apriVoce({ pasto, alimento = null, grammi = null, voce = null }) {
+export function apriVoce({ pasto = 'pranzo', alimento = null, grammi = null, voce = null, alSalva = null, alElimina = null, testoPulsante = null }) {
   const dialogo = h('dialog', { class: 'foglio', 'aria-labelledby': 'titolo-foglio' });
   document.body.append(dialogo);
   dialogo.addEventListener('close', () => dialogo.remove());                   // anche con il tasto Esc
@@ -71,7 +74,7 @@ export function apriVoce({ pasto, alimento = null, grammi = null, voce = null })
     campo.addEventListener('input', () => aggiorna());
 
     mostra(dialogo,
-      testa(`Aggiungi a ${ETICHETTE_PASTI[pastoCorrente].toLowerCase()}`),
+      testa(alSalva ? 'Scegli un alimento' : `Aggiungi a ${ETICHETTE_PASTI[pastoCorrente].toLowerCase()}`),
       h('div', { class: 'campo' }, h('label', { for: 'cerca' }, 'Cerca alimento'), campo,
         h('p', { class: 'aiuto' }, 'In cima i tuoi preferiti (★) e gli alimenti mangiati di recente.')),
       elenco);
@@ -94,8 +97,10 @@ export function apriVoce({ pasto, alimento = null, grammi = null, voce = null })
       id: 'grammi', type: 'text', inputmode: 'decimal', autocomplete: 'off', required: true,
       value: grammiIniziali === null ? '' : String(grammiIniziali).replace('.', ','), 'aria-describedby': 'errore-grammi anteprima',
     });
-    const selezionePasto = h('select', { id: 'pasto' },
+    // In modo "scegli solo" (pasto salvato) non c'è nessun pasto del giorno da scegliere.
+    const selezionePasto = alSalva ? null : h('select', { id: 'pasto' },
       PASTI.map(p => h('option', { value: p, selected: p === pastoIniziale }, ETICHETTE_PASTI[p])));
+    const pastoScelto = () => selezionePasto ? selezionePasto.value : pastoIniziale;
     const errore = h('p', { class: 'errore', id: 'errore-grammi', role: 'alert' });
     const anteprima = h('div', { class: 'anteprima', id: 'anteprima', 'aria-live': 'polite' });
 
@@ -114,7 +119,7 @@ export function apriVoce({ pasto, alimento = null, grammi = null, voce = null })
     const porzione = a.porzione;
     const parteEdibile = a.parteEdibile;
     const indietro = daRicerca
-      ? h('button', { type: 'button', class: 'btn btn-testo', 'aria-label': 'Torna alla ricerca', onclick: () => mostraRicerca(selezionePasto.value, testo) }, '‹')
+      ? h('button', { type: 'button', class: 'btn btn-testo', 'aria-label': 'Torna alla ricerca', onclick: () => mostraRicerca(pastoScelto(), testo) }, '‹')
       : null;
 
     const modulo = h('form', { novalidate: true, onsubmit: e => {
@@ -126,13 +131,13 @@ export function apriVoce({ pasto, alimento = null, grammi = null, voce = null })
         campoGrammi.focus();
         return;
       }
-      salva(a, g, selezionePasto.value, voce);
+      if (alSalva) alSalva(a, g); else salva(a, g, pastoScelto(), voce);
       dialogo.close();
     } },
       h('div', { class: 'avviso-stato' }, AVVISO_STATO),
       parteEdibile < 100 && h('p', { class: 'piccolo' },
         `I valori sono riferiti alla parte edibile (circa il ${numero1(parteEdibile).replace(',0', '')}% dell'alimento intero: il resto è scarto, come buccia, ossa o guscio).`),
-      h('div', { class: 'campo' }, h('label', { for: 'pasto' }, 'Pasto'), selezionePasto),
+      selezionePasto && h('div', { class: 'campo' }, h('label', { for: 'pasto' }, 'Pasto'), selezionePasto),
       h('div', { class: 'campo' },
         h('label', { for: 'grammi' }, 'Quantità in grammi'), campoGrammi, errore,
         porzione && h('div', { class: 'chips' },
@@ -140,8 +145,9 @@ export function apriVoce({ pasto, alimento = null, grammi = null, voce = null })
             `${porzione.nome === 'porzione CREA' ? 'Porzione tipica' : porzione.nome} (${grammiPesati(porzione.grammi)})`))),
       anteprima,
       h('div', { class: 'azioni' },
-        h('button', { type: 'submit', class: 'btn btn-primario' }, voce ? 'Salva modifiche' : 'Aggiungi al diario'),
+        h('button', { type: 'submit', class: 'btn btn-primario' }, testoPulsante ?? (voce ? 'Salva modifiche' : alSalva ? 'Aggiungi' : 'Aggiungi al diario')),
         voce && h('button', { type: 'button', class: 'btn btn-pericolo', onclick: () => { elimina(voce); dialogo.close(); } }, 'Elimina'),
+        alElimina && h('button', { type: 'button', class: 'btn btn-pericolo', onclick: () => { alElimina(); dialogo.close(); } }, 'Rimuovi'),
         h('button', { type: 'button', class: 'btn', onclick: () => dialogo.close() }, 'Annulla')));
 
     mostra(dialogo, testa(etichettaAlimento(a), indietro),

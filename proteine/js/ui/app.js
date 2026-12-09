@@ -8,8 +8,15 @@ import { caricaUfficiali, creaCatalogo } from '../dati/catalogo.js';
 import { eMinorenne } from '../calcoli/obiettivi.js';
 import { renderOggi } from './oggi.js';
 import { renderProfilo } from './profilo.js';
+import { renderAlimenti } from './alimenti.js';
+import { renderPasti } from './pasti.js';
+import { renderStatistiche } from './statistiche.js';
+import { renderPiano } from './piano.js';
+import { renderDati } from './dati.js';
 
-const VISTE = { oggi: renderOggi, profilo: renderProfilo };
+const VISTE = { oggi: renderOggi, alimenti: renderAlimenti, pasti: renderPasti, statistiche: renderStatistiche, piano: renderPiano, profilo: renderProfilo, dati: renderDati };
+// "Dati e backup" si raggiunge dal Profilo: nella barra in basso resta evidenziato "Profilo".
+const VOCE_BARRA = { dati: 'profilo' };
 const vistaDaIndirizzo = () => {
   const nome = location.hash.replace('#/', '');
   return nome in VISTE ? nome : 'oggi';
@@ -32,7 +39,7 @@ function disegna({ spostaFocus = false } = {}) {
   const vista = vistaDaIndirizzo();
   disegnaNota();
   for (const link of document.querySelectorAll('.navbar a')) {
-    if (link.dataset.vista === vista) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
+    if (link.dataset.vista === (VOCE_BARRA[vista] ?? vista)) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   }
   VISTE[vista](elVista);
   if (spostaFocus) { elVista.focus({ preventScroll: true }); window.scrollTo(0, 0); }
@@ -50,6 +57,7 @@ async function avvia() {
   if (avviso) mostraAvviso(avviso);
   try {
     const ufficiali = await caricaUfficiali(new URL('../../data/alimenti.json', import.meta.url));
+    stato.ufficiali = ufficiali;
     stato.catalogo = creaCatalogo(ufficiali, dati.alimentiMiei);
   } catch (errore) {
     disegnaNota();
@@ -68,6 +76,16 @@ async function avvia() {
     notifica();
   });
   disegna();
+  registraServiceWorker();
+}
+
+/**
+ * Il service worker salva i file dell'app in una cache: dopo la prima apertura l'app parte anche senza rete.
+ * Funziona solo su https:// o su localhost (non aprendo il file con doppio clic).
+ */
+function registraServiceWorker() {
+  if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) return;
+  navigator.serviceWorker.register('sw.js').catch(errore => console.warn('Service worker non registrato:', errore));
 }
 
 avvia();

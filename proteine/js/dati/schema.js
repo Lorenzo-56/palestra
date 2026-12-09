@@ -10,6 +10,7 @@
 import { dataValida } from '../calcoli/date.js';
 import { ATTIVITA } from '../calcoli/obiettivi.js';
 import { STATI, kcalAttese, TOLLERANZA_KCAL } from '../calcoli/coerenza.js';
+import { linkSicuro } from '../calcoli/alimenti.js';
 
 export const SCHEMA_VERSION = 1;
 export const PASTI = ['colazione', 'pranzo', 'cena', 'spuntino'];
@@ -155,6 +156,11 @@ export function validaDati(d, { idUfficiali = [] } = {}) {
         if (attese > 0 && Math.abs(a.kcal - attese) / attese > TOLLERANZA_KCAL) avvisi.push(`${q} (${a.nome}): le kcal non tornano con i macro (attese circa ${Math.round(attese)}).`);
       }
     }
+    // Il link della fonte finisce in un <a href>: accettiamo solo http(s), mai "javascript:...".
+    if (a.fonte != null) {
+      if (typeof a.fonte !== 'object' || (a.fonte.testo != null && typeof a.fonte.testo !== 'string')) err(`${q}.fonte`, 'deve avere un testo');
+      else if (a.fonte.link != null && !linkSicuro(a.fonte.link)) err(`${q}.fonte.link`, 'il link deve iniziare con http:// o https://');
+    }
     if (a.porzione != null && !(eTesto(a.porzione.nome) && eNum(a.porzione.grammi) && a.porzione.grammi > 0)) err(`${q}.porzione`, 'deve avere nome e grammi maggiori di 0');
   });
 
@@ -232,3 +238,9 @@ export function importaJSON(testo, opzioni = {}) {
   }
   return { ok: true, dati: m.dati, avvisi };
 }
+
+/**
+ * Il testo del file di backup: gli stessi dati salvati nel browser, scritti in modo leggibile.
+ * Contiene schemaVersion, quindi importaJSON() lo riconosce e, se un giorno il formato cambia, lo migra.
+ */
+export const esportaJSON = dati => JSON.stringify(dati, null, 2);
