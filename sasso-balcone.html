@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il sasso dal balcone – Problema 2 (energia meccanica)</title>
+<meta name="claude:search" content="Soluzione illustrata e interattiva di un problema di fisica sul lancio di un sasso dal balcone con conservazione dell'energia meccanica. Si muove il cursore del tempo per vedere sasso, grafico y(t) e barre di energia cinetica e potenziale; ci sono i calcoli passo passo e il lavoro della resistenza dell'aria. Aspetto pulito a schede, adatto a studenti di liceo.">
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1d2430; --muted:#5d6878; --line:#dde2ea;
+    --ec:#e8890c; --ep:#2f6fdb; --em:#2a9d6f; --loss:#d64545; --accent:#2f6fdb;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#12161c; --card:#1b2129; --ink:#e8ecf2; --muted:#9aa6b6; --line:#2d3643;
+           --ec:#f0a13a; --ep:#6da0ff; --em:#4cc593; --loss:#ff7b7b; --accent:#6da0ff; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:1040px;margin:0 auto;padding:20px 16px 56px}
+  h1{font-size:1.7rem;margin:0 0 4px}
+  h2{font-size:1.2rem;margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 16px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+  .chip{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.93rem}
+  .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px}
+  @media (max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+  svg{display:block;width:100%;height:auto}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+  button{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:9px;padding:6px 12px;cursor:pointer}
+  button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  input[type=range]{flex:1 1 160px;min-width:120px;accent-color:var(--accent)}
+  .read{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+  .read div{background:var(--bg);border-radius:10px;padding:6px 10px;text-align:center}
+  .read b{display:block;font-size:1.15rem;font-variant-numeric:tabular-nums}
+  .read span{font-size:.8rem;color:var(--muted)}
+  .bar{display:grid;grid-template-columns:96px 1fr 70px;gap:8px;align-items:center;margin:6px 0;font-size:.93rem}
+  .track{height:20px;background:var(--bg);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .fill{height:100%;width:0}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  .formula{background:var(--bg);border-left:4px solid var(--accent);border-radius:6px;padding:8px 12px;margin:8px 0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:1rem;overflow-x:auto}
+  .res{display:inline-block;background:#e6f6ee;color:#0d5a3a;border:1px solid #9fd8bc;border-radius:8px;padding:2px 10px;font-weight:700}
+  @media (prefers-color-scheme: dark){.res{background:#14382a;color:#8be2b9;border-color:#2c6b52}}
+  ol{padding-left:22px;margin:6px 0}
+  li{margin:6px 0}
+  table{border-collapse:collapse;width:100%;font-size:.95rem;margin-top:8px}
+  th,td{border:1px solid var(--line);padding:6px 8px;text-align:center}
+  th{background:var(--bg)}
+  .stack{display:flex;height:26px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+  .stack div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:.8rem;white-space:nowrap}
+  .hatch{background:repeating-linear-gradient(45deg,var(--loss),var(--loss) 5px,#f3a1a1 5px,#f3a1a1 10px)}
+  .rowlab{font-size:.9rem;margin:10px 0 3px;color:var(--muted)}
+  .note{color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Il sasso dal balcone</h1>
+  <p class="sub">Problema 2 — risolto con la conservazione dell'energia meccanica</p>
+
+  <div class="card">
+    <h2>Dati</h2>
+    Un sasso viene lanciato <b>verso l'alto</b> da un balcone.
+    <div class="chips">
+      <span class="chip">H = 5,0 m (altezza del balcone)</span>
+      <span class="chip">m = 0,30 kg</span>
+      <span class="chip">v₀ = 8,0 m/s</span>
+      <span class="chip">g = 9,8 m/s²</span>
+    </div>
+    <p class="note" style="margin:10px 0 0">Scelgo lo <b>zero dell'energia potenziale al suolo</b> (y = 0). Energia potenziale: E<sub>p</sub> = m · g · y. Energia cinetica: E<sub>c</sub> = ½ · m · v².</p>
+  </div>
+
+  <!-- ANIMAZIONE -->
+  <div class="card">
+    <h2>Guarda cosa succede (sposta il cursore del tempo)</h2>
+    <div class="grid">
+      <div>
+        <svg id="scene" viewBox="0 0 360 450" role="img" aria-label="Scena: balcone, suolo e sasso">
+          <!-- cielo/terreno -->
+          <rect x="0" y="420" width="360" height="30" fill="#8a7a63" opacity=".35"/>
+          <line x1="0" y1="420" x2="360" y2="420" stroke="#6b5d49" stroke-width="3"/>
+          <!-- edificio -->
+          <rect x="30" y="220" width="140" height="200" fill="#c9ced8" stroke="#8a93a3" stroke-width="2"/>
+          <g fill="#eaf1fb" stroke="#8a93a3">
+            <rect x="48" y="245" width="26" height="34"/><rect x="88" y="245" width="26" height="34"/><rect x="128" y="245" width="26" height="34"/>
+            <rect x="48" y="305" width="26" height="34"/><rect x="88" y="305" width="26" height="34"/><rect x="128" y="305" width="26" height="34"/>
+            <rect x="48" y="365" width="26" height="34"/><rect x="128" y="365" width="26" height="34"/>
+          </g>
+          <!-- balcone -->
+          <rect x="170" y="216" width="52" height="8" fill="#6c7586"/>
+          <line x1="222" y1="216" x2="222" y2="196" stroke="#6c7586" stroke-width="3"/>
+          <line x1="170" y1="196" x2="222" y2="196" stroke="#6c7586" stroke-width="3"/>
+          <!-- riferimenti -->
+          <g stroke="#8a93a3" stroke-width="1" stroke-dasharray="4 4" fill="none">
+            <line x1="222" y1="220" x2="262" y2="220"/>
+            <line x1="196" y1="89" x2="262" y2="89" id="maxline"/>
+          </g>
+          <!-- quote -->
+          <g font-size="11.5" fill="currentColor">
+            <line x1="262" y1="420" x2="262" y2="89" stroke="#8a93a3" stroke-width="1.5"/>
+            <line x1="257" y1="420" x2="267" y2="420" stroke="#8a93a3" stroke-width="1.5"/>
+            <line x1="257" y1="220" x2="267" y2="220" stroke="#8a93a3" stroke-width="1.5"/>
+            <line x1="257" y1="89" x2="267" y2="89" stroke="#8a93a3" stroke-width="1.5"/>
+            <text x="270" y="414">0 (suolo)</text>
+            <text x="270" y="214" fill="#2f6fdb" font-weight="700">H = 5,0 m</text>
+            <text x="270" y="83" fill="#d64545" font-weight="700">8,3 m</text>
+            <text x="270" y="96" fill="#d64545" font-size="10">(quota max)</text>
+          </g>
+          <!-- sasso -->
+          <line id="varrow" x1="226" y1="220" x2="226" y2="220" stroke="#e8890c" stroke-width="4" marker-end="url(#ah)"/>
+          <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e8890c"/></marker></defs>
+          <circle id="stone" cx="200" cy="220" r="9" fill="#6b6f78" stroke="#2b2f36" stroke-width="2"/>
+          <text id="ylab" x="40" y="30" font-size="14" fill="currentColor"></text>
+        </svg>
+        <div class="controls">
+          <button id="play">▶ Avvia</button>
+          <button id="up" class="on">Lancio verso l'alto</button>
+          <button id="down">Lancio verso il basso</button>
+        </div>
+        <div class="controls"><span class="note">t =</span> <input id="slider" type="range" min="0" max="1000" value="0"> <b id="tlab" style="min-width:64px;text-align:right">0,00 s</b></div>
+      </div>
+
+      <div>
+        <div class="read">
+          <div><b id="ry">5,0 m</b><span>quota y</span></div>
+          <div><b id="rv">+8,0 m/s</b><span>velocità v (↑ positiva)</span></div>
+          <div><b id="rs">8,0 m/s</b><span>modulo |v|</span></div>
+        </div>
+
+        <svg id="plot" viewBox="0 0 340 170" role="img" aria-label="Grafico quota in funzione del tempo"></svg>
+
+        <div style="margin-top:6px">
+          <div class="bar"><span style="color:var(--ec);font-weight:700">E cinetica</span><div class="track"><div class="fill" id="bc" style="background:var(--ec)"></div></div><span class="num" id="nc"></span></div>
+          <div class="bar"><span style="color:var(--ep);font-weight:700">E potenziale</span><div class="track"><div class="fill" id="bp" style="background:var(--ep)"></div></div><span class="num" id="np"></span></div>
+          <div class="bar"><span style="color:var(--em);font-weight:700">E meccanica</span><div class="track"><div class="fill" id="bm" style="background:var(--em)"></div></div><span class="num" id="nm"></span></div>
+        </div>
+        <p class="note" style="margin:6px 0 0">La barra verde (energia totale) non cambia mai: l'energia si trasforma da cinetica a potenziale e viceversa.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PUNTO a -->
+  <div class="card">
+    <h2>a) Quota massima e velocità di arrivo (senza aria)</h2>
+    <p><b>Energia meccanica iniziale</b> (sul balcone, y = H):</p>
+    <div class="formula">E<sub>i</sub> = ½ · m · v₀² + m · g · H = ½ · 0,30 · 8,0² + 0,30 · 9,8 · 5,0 = 9,6 J + 14,7 J = <b>24,3 J</b></div>
+
+    <p><b>1) Quota massima.</b> Nel punto più alto il sasso si ferma un istante (v = 0), quindi tutta l'energia è potenziale:</p>
+    <div class="formula">m · g · y<sub>max</sub> = E<sub>i</sub> &nbsp;⟹&nbsp; y<sub>max</sub> = E<sub>i</sub> / (m · g) = 24,3 / (0,30 · 9,8) ≈ 8,27 m</div>
+    <p>Oppure: salita sopra il balcone h = v₀²/(2g) = 64/19,6 ≈ 3,27 m, quindi y<sub>max</sub> = 5,0 + 3,27 ≈ 8,27 m.<br>
+    <span class="res">Quota massima ≈ 8,3 m dal suolo</span></p>
+
+    <p><b>2) Velocità all'arrivo.</b> A terra (y = 0) tutta l'energia è cinetica:</p>
+    <div class="formula">½ · m · v² = E<sub>i</sub> &nbsp;⟹&nbsp; v = √(v₀² + 2 · g · H) = √(64 + 98) = √162 ≈ 12,7 m/s</div>
+    <p><span class="res">v ≈ 13 m/s (verso il basso)</span> &nbsp;<span class="note">(la massa si semplifica: non serve!)</span></p>
+
+    <p class="note" style="margin-bottom:4px">Le tre fotografie dell'energia (in joule):</p>
+    <table>
+      <tr><th></th><th>Balcone (partenza)</th><th>Punto più alto</th><th>Suolo (arrivo)</th></tr>
+      <tr><td>E<sub>c</sub></td><td>9,6</td><td>0</td><td>24,3</td></tr>
+      <tr><td>E<sub>p</sub></td><td>14,7</td><td>24,3</td><td>0</td></tr>
+      <tr><td><b>E<sub>m</sub></b></td><td><b>24,3</b></td><td><b>24,3</b></td><td><b>24,3</b></td></tr>
+    </table>
+  </div>
+
+  <!-- PUNTO b -->
+  <div class="card">
+    <h2>b) E se il sasso fosse lanciato verso il basso?</h2>
+    <p><span class="res">No: la velocità di arrivo sarebbe la stessa (≈ 12,7 m/s).</span></p>
+    <p><b>Motivo (energia):</b> l'energia cinetica dipende solo dal <i>modulo</i> della velocità (v²), non dalla direzione, e l'energia potenziale dipende solo dalla quota. Quindi l'energia meccanica iniziale è identica:</p>
+    <div class="formula">E<sub>i</sub> = ½ · m · v₀² + m · g · H = 24,3 J &nbsp;(in entrambi i casi)</div>
+    <p>Siccome (senza aria) l'energia meccanica si conserva, a terra l'energia cinetica è sempre 24,3 J, quindi v = √(2 · E<sub>i</sub>/m) = 12,7 m/s.
+    Cambia soltanto il <b>tempo di volo</b>: prova con i due pulsanti nell'animazione qui sopra.</p>
+    <table>
+      <tr><th></th><th>Verso l'alto</th><th>Verso il basso</th></tr>
+      <tr><td>Energia iniziale</td><td>24,3 J</td><td>24,3 J</td></tr>
+      <tr><td>Velocità a terra</td><td>12,7 m/s</td><td>12,7 m/s</td></tr>
+      <tr><td>Tempo di volo</td><td>≈ 2,1 s</td><td>≈ 0,48 s</td></tr>
+    </table>
+  </div>
+
+  <!-- PUNTO c -->
+  <div class="card">
+    <h2>c) Con la resistenza dell'aria: v = 11 m/s a terra</h2>
+    <p>La resistenza dell'aria è una forza <b>non conservativa</b>: il suo lavoro è uguale alla variazione di energia meccanica:</p>
+    <div class="formula">W<sub>aria</sub> = E<sub>finale</sub> − E<sub>iniziale</sub></div>
+    <ol>
+      <li>Energia finale (a terra, solo cinetica): &nbsp;E<sub>f</sub> = ½ · 0,30 · 11² = 0,15 · 121 ≈ <b>18,2 J</b></li>
+      <li>Energia iniziale (già calcolata): &nbsp;E<sub>i</sub> = <b>24,3 J</b></li>
+      <li>W<sub>aria</sub> = 18,15 − 24,3 ≈ <b>−6,2&nbsp;J</b></li>
+    </ol>
+    <p><span class="res">W<sub>aria</sub> ≈ −6 J</span> &nbsp;Il segno <b>meno</b> perché la forza dell'aria è sempre opposta al moto: toglie energia al sasso (che si trasforma in calore e moto dell'aria). È circa il 25% dell'energia iniziale.</p>
+
+    <div class="rowlab">Energia iniziale (balcone)</div>
+    <div class="stack">
+      <div style="width:39.5%;background:var(--ec)">E<sub>c</sub>&nbsp;9,6&nbsp;J</div>
+      <div style="width:60.5%;background:var(--ep)">E<sub>p</sub>&nbsp;14,7&nbsp;J</div>
+    </div>
+    <div class="rowlab">Energia finale senza aria (a terra)</div>
+    <div class="stack">
+      <div style="width:100%;background:var(--ec)">E<sub>c</sub>&nbsp;24,3&nbsp;J</div>
+    </div>
+    <div class="rowlab">Energia finale reale (con aria, v = 11 m/s)</div>
+    <div class="stack">
+      <div style="width:74.7%;background:var(--ec)">E<sub>c</sub>&nbsp;18,2&nbsp;J</div>
+      <div class="hatch" style="width:25.3%;color:#fff;text-shadow:0 0 3px #000">−6,2&nbsp;J</div>
+    </div>
+    <p class="note" style="margin-top:6px">La parte a righe rosse è l'energia «persa» a causa dell'aria.</p>
+  </div>
+
+  <div class="card">
+    <h2>Risposte in breve</h2>
+    <ol>
+      <li><b>a)</b> quota massima ≈ <b>8,3 m</b>; velocità a terra ≈ <b>13 m/s</b> (12,7)</li>
+      <li><b>b)</b> <b>No</b>, resta ≈ 13 m/s: l'energia meccanica iniziale è la stessa e l'energia cinetica non dipende dalla direzione.</li>
+      <li><b>c)</b> W<sub>aria</sub> ≈ <b>−6,2&nbsp;J</b></li>
+    </ol>
+  </div>
+</div>
+
+<script>
+(function(){
+  const m=0.30, H=5.0, v0=8.0, g=9.8;
+  const vf=Math.sqrt(v0*v0+2*g*H);        // 12,73 m/s
+  const E=0.5*m*v0*v0+m*g*H;               // 24,3 J
+  let dir=1, t=0, playing=false, last=0;
+  const $=id=>document.getElementById(id);
+  const f=(n,d)=>n.toFixed(d).replace('.',',');
+  const T=()=> dir===1 ? (v0+vf)/g : (vf-v0)/g;
+  function st(tt){
+    tt=Math.min(Math.max(tt,0),T());
+    return {y:Math.max(H+dir*v0*tt-0.5*g*tt*tt,0), v:dir*v0-g*tt};
+  }
+  // la scena usa 420 come suolo e 40 px/m: 0 m -> 420
+  const PY=y=>420-40*y;
+
+  // grafico y(t)
+  const PL={x0:36,x1:326,y0:140,y1:12,tmax:2.2,ymax:9};
+  const px=tt=>PL.x0+(tt/PL.tmax)*(PL.x1-PL.x0);
+  const py=y=>PL.y0-(y/PL.ymax)*(PL.y0-PL.y1);
+  function drawPlot(){
+    let s='';
+    for(let y=0;y<=9;y+=3){ s+=`<line x1="${PL.x0}" x2="${PL.x1}" y1="${py(y)}" y2="${py(y)}" stroke="#8a93a3" stroke-opacity=".35"/><text x="${PL.x0-5}" y="${py(y)+4}" font-size="10" text-anchor="end" fill="currentColor">${y}</text>`; }
+    for(let k=0;k<=2;k+=0.5){ s+=`<line x1="${px(k)}" x2="${px(k)}" y1="${PL.y0}" y2="${PL.y0+4}" stroke="#8a93a3"/><text x="${px(k)}" y="${PL.y0+15}" font-size="10" text-anchor="middle" fill="currentColor">${String(k).replace('.',',')}</text>`; }
+    s+=`<line x1="${PL.x0}" x2="${PL.x1}" y1="${PL.y0}" y2="${PL.y0}" stroke="#8a93a3"/><line x1="${PL.x0}" x2="${PL.x0}" y1="${PL.y0}" y2="${PL.y1}" stroke="#8a93a3"/>`;
+    s+=`<text x="${PL.x1}" y="${PL.y0+28}" font-size="11" text-anchor="end" fill="currentColor">t (s)</text><text x="${PL.x0+4}" y="10" font-size="11" fill="currentColor">y (m)</text>`;
+    let d=''; const n=120, Tm=T();
+    for(let i=0;i<=n;i++){ const tt=Tm*i/n; const q=st(tt); d+=(i?'L':'M')+px(tt).toFixed(1)+','+py(q.y).toFixed(1); }
+    s+=`<line x1="${PL.x0}" x2="${PL.x1}" y1="${py(H)}" y2="${py(H)}" stroke="#2f6fdb" stroke-dasharray="4 4"/><text x="${PL.x1}" y="${py(H)-4}" font-size="10" text-anchor="end" fill="#2f6fdb">balcone 5,0 m</text>`;
+    s+=`<path d="${d}" fill="none" stroke="#6c7586" stroke-width="2"/>`;
+    s+=`<circle id="pdot" r="5.5" fill="#e8890c" stroke="#fff" stroke-width="1.5"/>`;
+    $('plot').innerHTML=s;
+  }
+
+  function render(){
+    const Tm=T(); if(t>Tm) t=Tm;
+    const q=st(t), Ec=0.5*m*q.v*q.v, Ep=m*g*q.y;
+    // scena
+    const cy=PY(q.y);
+    $('stone').setAttribute('cy',cy);
+    const len=q.v*4; // px, verso l'alto per v>0
+    $('varrow').setAttribute('y1',cy); $('varrow').setAttribute('y2',cy-len+(Math.abs(len)<2?0:0));
+    $('varrow').style.opacity = Math.abs(q.v)<0.3 ? 0 : 1;
+    $('ylab').textContent='y = '+f(q.y,1)+' m';
+    // letture
+    $('ry').textContent=f(q.y,1)+' m';
+    $('rv').textContent=(q.v>=0?'+':'−')+f(Math.abs(q.v),1)+' m/s';
+    $('rs').textContent=f(Math.abs(q.v),1)+' m/s';
+    $('tlab').textContent=f(t,2)+' s';
+    // barre
+    $('bc').style.width=(Ec/E*100)+'%'; $('bp').style.width=(Ep/E*100)+'%'; $('bm').style.width=((Ec+Ep)/E*100)+'%';
+    $('nc').textContent=f(Ec,1)+' J'; $('np').textContent=f(Ep,1)+' J'; $('nm').textContent=f(Ec+Ep,1)+' J';
+    // grafico
+    const dot=$('pdot'); if(dot){ dot.setAttribute('cx',px(t)); dot.setAttribute('cy',py(q.y)); }
+    $('slider').value=Math.round(t/Tm*1000);
+  }
+
+  function setDir(d){
+    dir=d; t=0; playing=false; $('play').textContent='▶ Avvia';
+    $('up').classList.toggle('on',d===1); $('down').classList.toggle('on',d===-1);
+    drawPlot(); render();
+  }
+  function loop(ts){
+    if(!playing) return;
+    const dt=Math.min((ts-last)/1000,0.05); last=ts;
+    t+=dt*0.6;                                // rallentatore (0,6x)
+    if(t>=T()){ t=T(); playing=false; $('play').textContent='↻ Rivedi'; }
+    render();
+    if(playing) requestAnimationFrame(loop);
+  }
+  $('play').onclick=()=>{
+    if(playing){ playing=false; $('play').textContent='▶ Riprendi'; return; }
+    if(t>=T()) t=0;
+    playing=true; $('play').textContent='❚❚ Pausa'; last=performance.now(); requestAnimationFrame(loop);
+  };
+  $('slider').oninput=e=>{ playing=false; $('play').textContent='▶ Avvia'; t=e.target.value/1000*T(); render(); };
+  $('up').onclick=()=>setDir(1);
+  $('down').onclick=()=>setDir(-1);
+  setDir(1);
+})();
+</script>
+</body>
+</html>
